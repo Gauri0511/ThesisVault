@@ -25,6 +25,7 @@ thesisvault/
 ├── firebase.json          # Firebase configuration (optional)
 ├── gradlew / gradlew.bat  # Gradle wrapper scripts
 └── README.md
+```
 
 Prerequisites
 Android Studio (latest stable version)
@@ -45,3 +46,10 @@ Wait for Gradle to sync automatically.
 (Optional) If you are using Firebase, add your own google-services.json inside the app/ directory.
 
 Connect an Android device or start an emulator, then click Run (▶).
+## Screenshots
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b6709170-9a16-4180-993d-51344d18e745" width="200" alt="Screen 1" />
+  <img src="https://github.com/user-attachments/assets/ea21e571-fc7c-4155-9d5e-5b68c43837f0" width="200" alt="Screen 2" />
+  <img src="https://github.com/user-attachments/assets/4fccc856-999f-4d4d-8f58-16f43fbe030a" width="200" alt="Screen 3" />
+</p>
